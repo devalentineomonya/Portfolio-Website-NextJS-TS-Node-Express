@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -27,21 +27,21 @@ const cardVariants = {
     y: 0,
     transition: { duration: 0.6, ease: "easeOut" },
   },
-};
+} as Variants;
 
 const imageHoverVariants = {
   hover: { scale: 1.05 },
-};
+} as Variants;
 
 const overlayVariants = {
   hidden: { opacity: 0 },
   hover: { opacity: 1 },
-};
+} as Variants
 
 const linkVariants = {
   hidden: { opacity: 0, x: -10 },
   visible: { opacity: 1, x: 0 },
-};
+} as Variants
 
 export default function ProjectCard({
   title,
