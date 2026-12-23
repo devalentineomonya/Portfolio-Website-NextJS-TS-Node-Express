@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 import { getAllBlogPosts } from "@/lib/blog";
 import { NextResponse } from "next/server";
 

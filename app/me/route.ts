@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 import { getAllBlogPosts } from "@/lib/blog";
 import { client } from "@/sanity/lib/client";
 import { ProjectTypes } from "@/types/project";

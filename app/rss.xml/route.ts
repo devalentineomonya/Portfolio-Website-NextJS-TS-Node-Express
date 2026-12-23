@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 import { generateRSSFeed } from "@/lib/rss";
 
 export async function GET() {
