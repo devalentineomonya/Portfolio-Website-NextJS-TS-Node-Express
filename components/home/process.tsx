@@ -8,14 +8,14 @@ const HUB = { x: 900, y: 18 };
 const branches = [
   {
     num: "01",
-    title: "Plan",
-    tone: "lilac",
+    title: "Shape",
+    tone: "sand",
     x: 240,
     y: 450,
     leaves: [
-      { text: "Learn your business", dx: -130, y: 720 },
-      { text: "Agree what to build", dx: 130, y: 720 },
-      { text: "Design the screens", dx: 0, y: 860 },
+      { text: "Hear your idea", dx: -130, y: 720 },
+      { text: "Pick the best tech", dx: 130, y: 720 },
+      { text: "Map the user flow", dx: 0, y: 860 },
     ],
   },
   {
@@ -25,21 +25,21 @@ const branches = [
     x: 720,
     y: 520,
     leaves: [
-      { text: "Store & checkout", dx: -130, y: 740 },
-      { text: "POS, stock & CRM", dx: 130, y: 740 },
-      { text: "M-Pesa & card payments", dx: 0, y: 870 },
+      { text: "Next.js frontend", dx: -130, y: 740 },
+      { text: "NestJS backend & API", dx: 130, y: 740 },
+      { text: "SEO & GEO markup", dx: 0, y: 870 },
     ],
   },
   {
     num: "03",
-    title: "Launch",
+    title: "Deploy",
     tone: "tangerine",
     x: 1200,
     y: 450,
     leaves: [
-      { text: "Go live & monitor", dx: -130, y: 720 },
-      { text: "First paying customer", dx: 130, y: 720 },
-      { text: "Support as you grow", dx: 0, y: 860 },
+      { text: "Setup Linux VPS", dx: -130, y: 720 },
+      { text: "Submit to search & AI", dx: 130, y: 720 },
+      { text: "Keep it live & fast", dx: 0, y: 860 },
     ],
   },
 ] as const;
@@ -60,7 +60,7 @@ export const Process = () => (
     <div className="site-process__map" data-map="">
       <div className="site-process__head">
         <span className="site-process__label">How it works</span>
-        <h2 className="site-process__headline">From first call to first sale.</h2>
+        <h2 className="site-process__headline">From rough idea to live URL.</h2>
       </div>
 
       <svg className="site-process__svg" viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
@@ -87,7 +87,7 @@ export const Process = () => (
 
       <div className="site-process__pos" style={at(HUB.x, HUB.y)}>
         <span className="site-process__hub" data-hub="">
-          Your business
+          Your idea
         </span>
       </div>
 

@@ -6,11 +6,13 @@ import { breadcrumbSchema, storiesListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Stories",
-  description: "Notes on software, learning and building things people use.",
+  description:
+    "Notes on Next.js, NestJS, Linux VPS deployment, SEO, GEO, and shipping software people use.",
   alternates: { canonical: "/stories" },
   openGraph: {
     title: "Stories | Valentine Omonya",
-    description: "Notes on software, learning and building things people use.",
+    description:
+      "Notes on Next.js, NestJS, Linux VPS deployment, SEO, GEO, and shipping software people use.",
     url: "/stories",
   },
 };

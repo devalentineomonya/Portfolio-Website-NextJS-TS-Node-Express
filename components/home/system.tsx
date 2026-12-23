@@ -2,10 +2,10 @@ import type { CSSProperties, ReactNode } from "react";
 import { Brace } from "@/components/ui/brace";
 import { SystemMotion } from "@/components/home/system-motion";
 
-const TITLE = "From tech chaos to a working system.";
+const TITLE = "From a raw idea to living software.";
 
 const COPY =
-  "Orders in WhatsApp, stock in a spreadsheet, payments somewhere else. I connect your store, M-Pesa and card payments, stock and customers into one system your team actually uses.";
+  "Sketches in a notebook, messy docs, or a concept waiting in your head. I turn ideas into fast Next.js websites and NestJS apps, put them live on a Linux VPS, and make sure search engines and AI assistants actually notice you.";
 
 /** A point on the board: x/y on desktop, mx/my on small screens, as % of the board. */
 type Spot = { x: number; y: number; mx: number; my: number };
@@ -53,7 +53,7 @@ const ICONS: Record<string, ReactNode> = {
 const APPS = [
   {
     icon: "folder",
-    tone: "#ff6a2b",
+    tone: "var(--tangerine)",
     badge: 4,
     r: 6,
     from: { x: 6, y: 40, mx: 10, my: 30 },
@@ -61,7 +61,7 @@ const APPS = [
   },
   {
     icon: "bell",
-    tone: "#c7e86b",
+    tone: "var(--sand)",
     badge: 9,
     r: -10,
     from: { x: 32, y: 84, mx: 24, my: 90 },
@@ -69,7 +69,7 @@ const APPS = [
   },
   {
     icon: "chat",
-    tone: "#8fe3b8",
+    tone: "var(--chalk)",
     badge: 2,
     r: -8,
     from: { x: 10, y: 18, mx: 12, my: 8 },
@@ -77,7 +77,7 @@ const APPS = [
   },
   {
     icon: "sheet",
-    tone: "#c7e86b",
+    tone: "var(--sand)",
     badge: 0,
     r: 4,
     from: { x: 53, y: 24, mx: 80, my: 7 },
@@ -85,7 +85,7 @@ const APPS = [
   },
   {
     icon: "mail",
-    tone: "#ffc21a",
+    tone: "var(--tangerine)",
     badge: 12,
     r: 8,
     from: { x: 69, y: 88, mx: 62, my: 90 },
@@ -93,7 +93,7 @@ const APPS = [
   },
   {
     icon: "calendar",
-    tone: "#c9b6ff",
+    tone: "var(--chalk)",
     badge: 0,
     r: -6,
     from: { x: 95, y: 88, mx: 90, my: 84 },
@@ -101,7 +101,7 @@ const APPS = [
   },
   {
     icon: "chart",
-    tone: "#ffb4a2",
+    tone: "var(--sand)",
     badge: 0,
     r: -5,
     from: { x: 30, y: 38, mx: 42, my: 30 },
@@ -109,7 +109,7 @@ const APPS = [
   },
   {
     icon: "cloud",
-    tone: "#f2efe6",
+    tone: "var(--chalk)",
     badge: 0,
     r: 10,
     from: { x: 97, y: 72, mx: 90, my: 46 },
@@ -118,27 +118,42 @@ const APPS = [
 ] as const;
 
 const NOTES = [
-  { text: "Which CRM??", tone: "#ffcf33", r: -3, at: { x: 17, y: 57, mx: 22, my: 58 } },
   {
-    text: "Password is on the fridge",
-    tone: "#ffcf33",
+    text: "Where do we host this?",
+    tone: "var(--sand)",
+    r: -3,
+    at: { x: 17, y: 57, mx: 22, my: 58 },
+  },
+  {
+    text: "Cloud bill is $400/mo?!",
+    tone: "var(--chalk)",
     r: 3,
     at: { x: 40, y: 79, mx: 44, my: 74 },
   },
   {
-    text: "M-Pesa total doesn't match",
-    tone: "#ffcf33",
+    text: "Does ChatGPT even see us?",
+    tone: "var(--sand)",
     r: 7,
     at: { x: 64, y: 42, mx: 66, my: 38 },
   },
-  { text: "Export to Excel. Again.", tone: "#ff9f7a", r: 9, at: { x: 80, y: 27, mx: 46, my: 13 } },
-  { text: "Who owns this?", tone: "#c7e86b", r: -4, at: { x: 91, y: 38, mx: 82, my: 64 } },
+  {
+    text: "Why don't we rank on Google?",
+    tone: "var(--chalk)",
+    r: 9,
+    at: { x: 80, y: 27, mx: 46, my: 13 },
+  },
+  {
+    text: "Only works on my laptop...",
+    tone: "var(--sand)",
+    r: -4,
+    at: { x: 91, y: 38, mx: 82, my: 64 },
+  },
 ] as const;
 
 const CABLES = [
-  { tone: "#f2efe6", r: 8, at: { x: 34, y: 17, mx: 30, my: 44 } },
-  { tone: "#8fe3b8", r: 22, at: { x: 93, y: 52, mx: 74, my: 22 } },
-  { tone: "#ff6a2b", r: -12, at: { x: 11, y: 84, mx: 16, my: 80 } },
+  { tone: "var(--chalk)", r: 8, at: { x: 34, y: 17, mx: 30, my: 44 } },
+  { tone: "var(--sand)", r: 22, at: { x: 93, y: 52, mx: 74, my: 22 } },
+  { tone: "var(--tangerine)", r: -12, at: { x: 11, y: 84, mx: 16, my: 80 } },
 ] as const;
 
 const HUB: Spot = { x: 56, y: 56, mx: 50, my: 50 };
@@ -150,7 +165,7 @@ export const System = () => (
     <div className="site-system__pin">
       <header className="site-system__head">
         <span className="site-system__label" data-sys="label">
-          Operations, in order
+          The full picture
         </span>
         <h2 className="site-system__title" id="system-title" aria-label={TITLE}>
           {TITLE.split(" ").map((word, i) => (
@@ -175,7 +190,7 @@ export const System = () => (
       <div
         className="site-system__board"
         role="img"
-        aria-label="Scattered apps, sticky notes and loose cables pulled into one connected system around your business."
+        aria-label="Raw ideas, VPS deployment and SEO questions turned into one fast, live software system on Linux."
         data-sys="board"
       >
         <svg className="site-system__wires" aria-hidden="true" data-sys="wires">
@@ -258,8 +273,8 @@ export const System = () => (
 
         <span className="site-system__spot" style={spot(HUB)} data-sys="hub-slot">
           <span className="site-system__hub" data-sys="hub">
-            <strong>Your business</strong>
-            <small>One connected system</small>
+            <strong>Your idea</strong>
+            <small>Live on your VPS</small>
           </span>
         </span>
 

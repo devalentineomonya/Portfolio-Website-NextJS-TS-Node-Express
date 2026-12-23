@@ -21,13 +21,13 @@ html:has(.site)::-webkit-scrollbar {
 
 .site {
   --ink: #151515;
-  --chalk: #f2efe6;
-  --forest: #0e5a43;
-  --tangerine: #ff6a2b;
-  --butter: #ffd84a;
-  --lilac: #c9b6ff;
-  --mint: #8fe3b8;
+  --ink-soft: #232220;
   --muted: #5a5750;
+  --chalk: #f2efe6;
+  --sand: #e7dfd0;
+  --forest: #0e5a43;
+  --sage: #cfe0d4;
+  --tangerine: #ff6a2b;
   --display: var(--font-bricolage), system-ui, sans-serif;
   --hand: var(--font-caveat-brush), cursive;
   --mono: var(--font-dm-mono), ui-monospace, monospace;
@@ -131,7 +131,7 @@ html:has(.site)::-webkit-scrollbar {
   position: relative;
 }
 
-/* Pinned while the yellow section slides over it, like a curtain. */
+/* Pinned while the system section slides over it, like a curtain. */
 .site-hero {
   position: sticky;
   top: 0;
@@ -368,16 +368,12 @@ html:has(.site)::-webkit-scrollbar {
   box-shadow: 6px 6px 0 var(--ink);
 }
 
-.site-pill--butter {
-  background: var(--butter);
+.site-pill--sand {
+  background: var(--sand);
 }
 
-.site-pill--mint {
-  background: var(--mint);
-}
-
-.site-pill--lilac {
-  background: var(--lilac);
+.site-pill--sage {
+  background: var(--sage);
 }
 
 .site-pill--tangerine {
@@ -430,7 +426,7 @@ html:has(.site)::-webkit-scrollbar {
   z-index: 2;
   height: 380svh;
   overflow: clip;
-  background-color: var(--butter);
+  background-color: var(--sage);
   background-image:
     linear-gradient(rgba(21, 21, 21, 0.08) 1px, transparent 1px),
     linear-gradient(90deg, rgba(21, 21, 21, 0.08) 1px, transparent 1px);
@@ -654,8 +650,8 @@ html:has(.site)::-webkit-scrollbar {
   box-sizing: border-box;
   border: 2px solid var(--ink);
   border-radius: 999px;
-  background: #ef3b2d;
-  color: #fff;
+  background: var(--tangerine);
+  color: var(--ink);
   font-family: var(--mono);
   font-weight: 700;
   font-size: 11px;
@@ -1009,7 +1005,7 @@ html:has(.site)::-webkit-scrollbar {
   aspect-ratio: 5 / 4;
   border: 3px solid var(--ink);
   border-radius: 50%;
-  background: #fff;
+  background: var(--chalk);
   font-weight: 800;
   font-size: 5cqw;
 }
@@ -1022,7 +1018,7 @@ html:has(.site)::-webkit-scrollbar {
   height: 2cqw;
   border: 3px solid var(--ink);
   border-radius: 50%;
-  background: #fff;
+  background: var(--chalk);
 }
 
 .sc-bubble i + i {
@@ -1062,7 +1058,7 @@ html:has(.site)::-webkit-scrollbar {
   padding: 1.4cqw 1.8cqw;
   border: 2.5px solid var(--ink);
   border-radius: 2cqw;
-  background: #fff;
+  background: var(--chalk);
   box-shadow: 4px 4px 0 var(--ink);
 }
 
@@ -1130,7 +1126,7 @@ html:has(.site)::-webkit-scrollbar {
   height: 40%;
   border: 2.5px solid var(--ink);
   border-radius: 2cqw;
-  background: #fff;
+  background: var(--chalk);
   box-shadow: 4px 4px 0 var(--ink);
 }
 
@@ -1147,7 +1143,7 @@ html:has(.site)::-webkit-scrollbar {
   padding: 0.9cqw 1.4cqw;
   border-bottom: 2.5px solid var(--ink);
   border-radius: 1.6cqw 1.6cqw 0 0;
-  background: var(--butter);
+  background: var(--sand);
   font-weight: 800;
   font-size: max(10px, 1.9cqw);
 }
@@ -1185,7 +1181,7 @@ html:has(.site)::-webkit-scrollbar {
   border: 2.5px solid var(--ink);
   border-radius: 50%;
   background: var(--forest);
-  color: #fff;
+  color: var(--chalk);
   font-weight: 800;
   font-size: 2.6cqw;
 }
@@ -1232,7 +1228,7 @@ html:has(.site)::-webkit-scrollbar {
   height: 9cqw;
   border: 3px solid var(--ink);
   border-radius: 1.8cqw;
-  background: var(--lilac);
+  background: var(--sand);
   box-shadow: 4px 4px 0 var(--ink);
   font-weight: 800;
   font-size: max(12px, 2.8cqw);
@@ -1244,7 +1240,7 @@ html:has(.site)::-webkit-scrollbar {
 }
 
 .sc-layer--1 {
-  background: var(--chalk);
+  background: var(--sage);
 }
 
 /* 04: the plan on a chalkboard and the first paying customers. */
@@ -1264,7 +1260,7 @@ html:has(.site)::-webkit-scrollbar {
   border-radius: 1.6cqw;
   background: var(--forest);
   box-shadow:
-    inset 0 0 0 0.9cqw #c08a54,
+    inset 0 0 0 0.9cqw var(--sand),
     4px 4px 0 var(--ink);
   color: var(--chalk);
 }
@@ -1310,7 +1306,7 @@ html:has(.site)::-webkit-scrollbar {
   align-self: flex-end;
   font-family: var(--hand);
   font-size: max(15px, 3.6cqw);
-  color: var(--butter);
+  color: var(--sage);
   transform: rotate(-4deg);
 }
 
@@ -1340,7 +1336,7 @@ html:has(.site)::-webkit-scrollbar {
   aspect-ratio: 1;
   border: 3px solid var(--ink);
   border-radius: 50%;
-  background: #8b5a3c;
+  background: var(--chalk);
   transform: translateX(-50%);
 }
 
@@ -1355,7 +1351,7 @@ html:has(.site)::-webkit-scrollbar {
   margin-left: -3cqw;
   border: 2.5px solid var(--ink);
   border-radius: 50%;
-  background: var(--butter);
+  background: var(--tangerine);
   font-family: var(--mono);
   font-weight: 500;
   font-size: max(9px, 1.5cqw);
@@ -1404,7 +1400,7 @@ html:has(.site)::-webkit-scrollbar {
   display: block;
   font-family: var(--hand);
   font-size: 32px;
-  color: var(--butter);
+  color: var(--sage);
   text-transform: uppercase;
 }
 
@@ -1461,7 +1457,7 @@ html:has(.site)::-webkit-scrollbar {
 
 .site-work__row:hover .site-work__title {
   transform: translateX(clamp(8px, 1.6vw, 28px));
-  color: var(--butter);
+  color: var(--sage);
 }
 
 .site-work__host {
@@ -1507,7 +1503,8 @@ html:has(.site)::-webkit-scrollbar {
 }
 
 .site-work__row:hover .site-work__go {
-  background: var(--butter);
+  background: var(--tangerine);
+  border-color: var(--tangerine);
   color: var(--ink);
   transform: rotate(45deg);
 }
@@ -1549,7 +1546,7 @@ html:has(.site)::-webkit-scrollbar {
   height: 24px;
   padding: 0 10px;
   border-bottom: 3px solid var(--ink);
-  background: var(--butter);
+  background: var(--sand);
 }
 
 .site-preview__bar i {
@@ -1696,19 +1693,19 @@ html:has(.site)::-webkit-scrollbar {
   height: clamp(26px, 2.6vw, 38px);
   border: 2px solid var(--ink);
   border-radius: 50%;
-  background: #fff;
+  background: var(--chalk);
   color: var(--ink);
   font-family: var(--mono);
   font-size: clamp(10px, 1vw, 14px);
 }
 
-.site-node--lilac {
-  background: var(--lilac);
+.site-node--sand {
+  background: var(--sand);
 }
 
 .site-node--forest {
   background: var(--forest);
-  color: #fff;
+  color: var(--chalk);
 }
 
 .site-node--tangerine {
@@ -1747,7 +1744,7 @@ html:has(.site)::-webkit-scrollbar {
   display: block;
   font-family: var(--hand);
   font-size: 32px;
-  color: var(--butter);
+  color: var(--tangerine);
   text-transform: uppercase;
 }
 
@@ -1783,7 +1780,7 @@ html:has(.site)::-webkit-scrollbar {
   padding: 44px clamp(12px, 1.4vw, 20px);
   list-style: none;
   border-radius: 10px;
-  background-color: #232220;
+  background-color: var(--ink-soft);
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='14'%3E%3Crect width='18' height='12' y='1' rx='3' fill='%23f2efe6'/%3E%3C/svg%3E"),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='14'%3E%3Crect width='18' height='12' y='1' rx='3' fill='%23f2efe6'/%3E%3C/svg%3E");
@@ -1875,7 +1872,7 @@ html:has(.site)::-webkit-scrollbar {
 .site-frame__tech li {
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--mint);
+  background: var(--sage);
   font-family: var(--mono);
   font-size: 11px;
   text-transform: lowercase;
@@ -2000,7 +1997,7 @@ html:has(.site)::-webkit-scrollbar {
   border-radius: 999px;
   background: var(--ink);
   color: var(--chalk);
-  box-shadow: 6px 6px 0 var(--butter);
+  box-shadow: 6px 6px 0 var(--chalk);
   font-weight: 800;
   font-size: clamp(18px, 3.8vw, 64px);
   letter-spacing: -0.03em;
@@ -2048,7 +2045,7 @@ html:has(.site)::-webkit-scrollbar {
 }
 
 .site-cta.is-plugged .site-outlet::after {
-  background: var(--mint);
+  background: var(--forest);
 }
 
 .site-cta__links {
@@ -2156,7 +2153,7 @@ html:has(.site)::-webkit-scrollbar {
 
 .site-footer h2 {
   margin: 0 0 14px;
-  color: var(--butter);
+  color: var(--tangerine);
   font-family: var(--hand);
   font-weight: 400;
   font-size: 24px;
@@ -2358,20 +2355,16 @@ html:has(.site)::-webkit-scrollbar {
   box-shadow: 11px 11px 0 var(--ink);
 }
 
-.site-pcard--lilac .site-pcard__stage {
-  background: var(--lilac);
+.site-pcard--sage .site-pcard__stage {
+  background: var(--sage);
 }
 
-.site-pcard--mint .site-pcard__stage {
-  background: var(--mint);
+.site-pcard--sand .site-pcard__stage {
+  background: var(--sand);
 }
 
-.site-pcard--butter .site-pcard__stage {
-  background: var(--butter);
-}
-
-.site-pcard--tangerine .site-pcard__stage {
-  background: var(--tangerine);
+.site-pcard--forest .site-pcard__stage {
+  background: var(--forest);
 }
 
 .site-browser {
@@ -2541,7 +2534,7 @@ html:has(.site)::-webkit-scrollbar {
 }
 
 .site-nav a:hover {
-  background: var(--butter);
+  background: var(--sand);
 }
 
 .site-nav a[aria-current="page"] {
@@ -2890,21 +2883,18 @@ html:has(.site)::-webkit-scrollbar {
   padding: clamp(22px, 3vw, 40px);
   border: 3px solid var(--ink);
   border-radius: 36px;
-  background: var(--tone, var(--lilac));
+  background: var(--tone, var(--sand));
   box-shadow: 10px 10px 0 var(--ink);
 }
 
-.site-stop--lilac {
-  --tone: var(--lilac);
+.site-stop--chalk {
+  --tone: var(--chalk);
 }
-.site-stop--mint {
-  --tone: var(--mint);
+.site-stop--sand {
+  --tone: var(--sand);
 }
-.site-stop--butter {
-  --tone: var(--butter);
-}
-.site-stop--tangerine {
-  --tone: var(--tangerine);
+.site-stop--sage {
+  --tone: var(--sage);
 }
 
 .site-stop__num {
@@ -3094,21 +3084,24 @@ html:has(.site)::-webkit-scrollbar {
   overflow: hidden;
   border: 3px solid var(--ink);
   border-radius: 36px;
-  background: var(--tone, var(--butter));
+  background: var(--tone, var(--sand));
   box-shadow: 10px 10px 0 var(--ink);
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
 }
 
-.site-story--butter {
-  --tone: var(--butter);
+.site-story--sage {
+  --tone: var(--sage);
 }
-.site-story--lilac {
-  --tone: var(--lilac);
+.site-story--sand {
+  --tone: var(--sand);
 }
-.site-story--mint {
-  --tone: var(--mint);
+.site-story--forest {
+  --tone: var(--forest);
+}
+.site-story--forest .site-story__glyph {
+  color: var(--chalk);
 }
 .site-story--tangerine {
   --tone: var(--tangerine);

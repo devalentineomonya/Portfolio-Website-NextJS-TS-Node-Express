@@ -8,7 +8,7 @@ import { experiences } from "@/data/experience";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const TONES = ["lilac", "mint", "butter", "tangerine"] as const;
+const TONES = ["chalk", "sand", "sage"] as const;
 
 const stops = experiences.flatMap((exp) =>
   exp.roles.map((role) => ({ company: exp.company, location: exp.location, role })),
@@ -79,7 +79,8 @@ export const ExperienceTimeline = () => {
         <span className="site-tl__label">Track Record</span>
         <h1 className="site-tl__headline">Real clients. Live systems.</h1>
         <p className="site-tl__lede">
-          Who I&rsquo;ve built for, what I built, and what it changed for them.
+          Who I&rsquo;ve built for, what we shipped with Next.js &amp; NestJS, and how it runs on
+          Linux.
         </p>
         <a className="site-tl__resume" href={heroContent.links.email}>
           Start a project <span aria-hidden="true">→</span>

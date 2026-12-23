@@ -217,7 +217,7 @@ export const SystemMotion = () => {
       const cables = q<SVGElement>("[data-sys='cable']");
       const brace = q<HTMLElement>("[data-sys='brace']");
 
-      // The yellow rises over the sticky hero as a dome that flattens once it covers the screen.
+      // The section rises over the sticky hero as a dome that flattens once it covers the screen.
       const dome = `50% ${Math.round(window.innerHeight * 0.14)}px`;
       gsap.fromTo(
         section,

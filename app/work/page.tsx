@@ -7,12 +7,12 @@ import { breadcrumbSchema, projectListSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Online stores, websites and business systems built by Valentine Omonya for shops, clinics, schools and startups.",
+    "Software and websites built by Valentine Omonya with Next.js, NestJS and Linux VPS deployment — giving life to ideas with SEO and GEO visibility.",
   alternates: { canonical: "/work" },
   openGraph: {
     title: "Work | Valentine Omonya",
     description:
-      "Online stores, websites and business systems built by Valentine Omonya for shops, clinics, schools and startups.",
+      "Software and websites built by Valentine Omonya with Next.js, NestJS and Linux VPS deployment — giving life to ideas with SEO and GEO visibility.",
     url: "/work",
   },
 };

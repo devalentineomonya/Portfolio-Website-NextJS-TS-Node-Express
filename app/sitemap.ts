@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/config/site";
 
+export const dynamic = "force-static";
+
 /**
  * Static pages that make up Valentine's portfolio.
  */

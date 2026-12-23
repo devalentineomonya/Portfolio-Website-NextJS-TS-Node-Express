@@ -7,13 +7,13 @@ import { usePhysicsBlocks } from "@/components/home/use-physics-blocks";
 
 const PILLS = [
   { label: "Next.js", tone: "chalk", shape: "block" },
-  { label: "NestJS", tone: "mint", shape: "tab" },
-  { label: "E-Commerce", tone: "butter", shape: "round" },
-  { label: "Inventory", tone: "tangerine", shape: "round" },
-  { label: "POS & ERP", tone: "lilac", shape: "tab" },
-  { label: "M-Pesa & Stripe", tone: "mint", shape: "block" },
-  { label: "Fast & on Google", tone: "butter", shape: "block" },
-  { label: "More sales", tone: "lilac", shape: "round" },
+  { label: "NestJS", tone: "sage", shape: "tab" },
+  { label: "Linux & VPS", tone: "sand", shape: "round" },
+  { label: "SEO & GEO", tone: "tangerine", shape: "round" },
+  { label: "Full-Stack", tone: "chalk", shape: "tab" },
+  { label: "Docker Deploys", tone: "sage", shape: "block" },
+  { label: "Found on Google & AI", tone: "sand", shape: "block" },
+  { label: "Ideas to Life", tone: "tangerine", shape: "round" },
 ] as const;
 
 /** Brace is plain SVG, so give the physics a hidden block where its head is. */

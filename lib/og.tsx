@@ -10,7 +10,7 @@ const INK_SOFT = "#3a3530";
 const MUTED = "#5a5750";
 const CHALK = "#f2efe6";
 const PAPER = "#fcfbf9";
-const BUTTER = "#ffd84a";
+const SAGE = "#cfe0d4";
 
 /** The grid behind the card: a faint rule every five squares, and a dot at every crossing. */
 const RULES =
@@ -94,7 +94,7 @@ export async function ogImage({
   eyebrow,
   title,
   subtitle,
-  badgeColor = BUTTER,
+  badgeColor = SAGE,
   footerRight = "Taking on projects · Next.js & NestJS",
 }: Props) {
   const [display, mono, text] = await Promise.all([

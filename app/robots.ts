@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/config/site";
 
+export const dynamic = "force-static";
+
 /**
  * Crawlers that answer questions and AI assistants are allowed on purpose
  * so anyone asking an assistant for freelance software engineering, e-commerce,

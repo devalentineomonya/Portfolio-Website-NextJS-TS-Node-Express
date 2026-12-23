@@ -8,7 +8,7 @@ export const Cta = () => (
   <section className="site-cta" id="contact">
     <span className="site-cta__label">Contact</span>
     <h2 className="site-cta__headline">
-      Have a project?
+      Have an idea?
       <br />
       Plug me in.
     </h2>

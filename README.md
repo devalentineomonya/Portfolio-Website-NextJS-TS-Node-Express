@@ -21,6 +21,21 @@ Open [http://localhost:3000](http://localhost:3000).
 | `bun run typecheck`    | TypeScript, no emit                           |
 | `bun run format`       | Prettier, write (needs prettier on your PATH) |
 | `bun run format:check` | Prettier, check only                          |
+| `bun run cf:dev`       | Build static export and preview on Workers    |
+| `bun run cf:deploy`    | Build and deploy production to Cloudflare     |
+| `bun run cf:preview`   | Build and deploy a branch preview to Workers  |
+
+## Deployment (Cloudflare Workers)
+
+The app exports statically (`out/`) and deploys to Cloudflare Workers via `.github/workflows/deploy.yml`:
+
+- `main` deploys to `https://www.devalentine.com` (and `https://devalentine.com` 301-redirects to `www`).
+- Any other branch deploys as a Worker Preview on `<branch>.devalentine.com` (trailing `.0` is stripped, so `v1.0` -> `v1.devalentine.com`).
+
+Required GitHub repository secrets:
+
+- `CLOUDFLARE_API_TOKEN` — API token with **Workers Scripts: Edit** and **Zone / DNS** permissions for `devalentine.com`
+- `CLOUDFLARE_ACCOUNT_ID` — your Cloudflare Account ID
 
 ## Structure
 

@@ -1,17 +1,18 @@
 import { OG_CONTENT_TYPE, OG_SIZE, ogImage } from "@/lib/og";
 
-export const alt =
-  "Client work, e-commerce stores, payment integrations and business systems built by Valentine Omonya";
+export const dynamic = "force-static";
+
+export const alt = "Software, Next.js websites and NestJS systems built by Valentine Omonya";
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
 export default function Image() {
   return ogImage({
     eyebrow: "Work",
-    title: "Stores, payments & business systems.",
+    title: "Software, websites & systems.",
     subtitle:
-      "Online stores, business software, clinic platforms and M-Pesa tools, live for real clients.",
-    badgeColor: "#8fe3b8",
+      "Full-stack applications and Next.js sites deployed on Linux VPS, built for speed and search visibility.",
+    badgeColor: "#e7dfd0",
     footerRight: "Selected work",
   });
 }

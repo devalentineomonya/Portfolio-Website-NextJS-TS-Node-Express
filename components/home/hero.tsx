@@ -30,7 +30,7 @@ export const Hero = () => (
     <div className="site-bottom">
       <div className="site-intro" data-hero="fade">
         <div className="site-sign">
-          <span className="site-hand">freelance engineer</span>
+          <span className="site-hand">fullstack developer</span>
           <Eyes className="site-sign__eyes" />
         </div>
         <p className="site-copy">{heroContent.copy}</p>
@@ -47,7 +47,7 @@ export const Hero = () => (
 
       <div className="site-panel" data-hero="panel">
         <p className="site-panel__title" data-hero="fade">
-          Open for new projects · Online stores, payments and business systems.
+          Open for new projects · Next.js, NestJS, Linux VPS &amp; SEO/GEO.
         </p>
 
         <div className="site-panel__brace" data-hero-brace="">

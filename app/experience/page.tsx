@@ -6,12 +6,12 @@ import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Track Record",
   description:
-    "Where Valentine Omonya has built software: freelance client systems, Transcom Media, a university tech society and a clinic platform.",
+    "Where Valentine Omonya has built software: Next.js & NestJS development, Linux server setups, client systems, and live software products.",
   alternates: { canonical: "/experience" },
   openGraph: {
     title: "Track Record | Valentine Omonya",
     description:
-      "Where Valentine Omonya has built software: freelance client systems, Transcom Media, a university tech society and a clinic platform.",
+      "Where Valentine Omonya has built software: Next.js & NestJS development, Linux server setups, client systems, and live software products.",
     url: "/experience",
   },
 };

@@ -3,7 +3,7 @@ import { heroContent } from "@/data/hero";
 import { Brace } from "@/components/ui/brace";
 import { ServicesMotion } from "@/components/home/services-motion";
 
-const TONES = ["#fbf1cf", "#8fe3b8", "#ffc21a", "#f7d0c6"];
+const TONES = ["var(--sand)", "var(--sage)", "var(--chalk)", "var(--sand)"];
 
 /** Little window with a title bar, used by the payments scene. */
 const Window = ({ title, className }: { title: string; className: string }) => (
@@ -36,7 +36,7 @@ const SCENES: ReactNode[] = [
       </span>
     </span>
     <span className="sc-products">
-      {["#ff9f7a", "#8fe3b8", "#c9b6ff"].map((tone, i) => (
+      {["var(--tangerine)", "var(--sage)", "var(--sand)"].map((tone, i) => (
         <span className="sc-product" data-s={i === 1 ? "pick" : undefined} key={tone}>
           <span className="sc-product__img" style={{ background: tone }} />
           <span className="sc-product__lines">
@@ -53,10 +53,10 @@ const SCENES: ReactNode[] = [
       ))}
     </span>
   </Fragment>,
-  // Payments: Brace plugs the checkout into M-Pesa and both sides go green.
+  // Next.js & Web: Brace plugs the frontend into the backend and both sides go green.
   <Fragment key="payments">
-    <Window title="Checkout" className="sc-window--left" />
-    <Window title="M-Pesa" className="sc-window--right" />
+    <Window title="Next.js" className="sc-window--left" />
+    <Window title="NestJS" className="sc-window--right" />
     <svg className="sc-cables" viewBox="0 0 100 100" preserveAspectRatio="none" data-s="cables">
       {["M25 46C25 72 36 80 47 74", "M75 54C75 78 64 82 53 74"].map((d) => (
         <g key={d}>
@@ -66,19 +66,19 @@ const SCENES: ReactNode[] = [
       ))}
     </svg>
   </Fragment>,
-  // Business systems: the layers drop onto the stack one at a time.
+  // Linux & VPS stack: the layers drop onto the stack one at a time.
   <span className="sc-stack" key="systems">
-    {["POS · ERP · CRM", "API", "Database"].map((label, i) => (
+    {["Next.js UI", "NestJS API", "Linux VPS"].map((label, i) => (
       <span className={`sc-layer sc-layer--${i}`} data-s="layer" key={label}>
         {label}
       </span>
     ))}
   </span>,
-  // Launch: the plan goes up on the board and the first customers pay.
+  // Launch: the plan goes up on the board and the site goes live.
   <Fragment key="launch">
     <span className="sc-board">
       <span className="sc-board__row">
-        {["Idea", "Live", "Paid"].map((step, i) => (
+        {["Idea", "Build", "Live"].map((step, i) => (
           <span className="sc-board__step" data-s="step" key={step}>
             {i > 0 && <span className="sc-board__arrow" data-s="arrow" />}
             {step}
@@ -86,14 +86,14 @@ const SCENES: ReactNode[] = [
         ))}
       </span>
       <span className="sc-board__note" data-s="note">
-        first customer!
+        it&apos;s alive!
       </span>
     </span>
     <span className="sc-crowd">
-      {["#8fe3b8", "#ffd84a", "#ff9f7a"].map((tone) => (
+      {["var(--sage)", "var(--chalk)", "var(--tangerine)"].map((tone) => (
         <span className="sc-head" style={{ background: tone }} key={tone}>
           <span className="sc-coin" data-s="coin">
-            KSh
+            GEO
           </span>
         </span>
       ))}
@@ -105,7 +105,7 @@ const SCENES: ReactNode[] = [
 export const Services = () => (
   <section className="site-services" id="services">
     <span className="site-services__label">What I build</span>
-    <h2 className="site-services__headline">Websites that sell. Systems that run.</h2>
+    <h2 className="site-services__headline">Websites that get found. Software that runs.</h2>
 
     <div className="site-slides" data-slides="">
       <div className="site-slides__pin">
@@ -154,8 +154,8 @@ export const Services = () => (
 
       <div className="site-services__next">
         <p>
-          Most projects mix all four: a store that takes M-Pesa, wired into the stock system behind
-          it.
+          Next.js on the front, NestJS in the engine room, and Linux on the server — built to be
+          fast, reliable, and found by Google and AI engines.
         </p>
         <span className="site-services__hint">here&apos;s some of it, live</span>
       </div>

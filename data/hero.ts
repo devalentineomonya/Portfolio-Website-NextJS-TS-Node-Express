@@ -1,39 +1,40 @@
 export const heroContent = {
   brand: "devalentine.",
   word: "VALENTINE",
-  copy: "I build online stores, M-Pesa and card payments, and the systems behind them: POS, stock and customer records. One engineer, from first plan to first sale.",
+  copy: "I build fast software and websites with Next.js and NestJS, hosted cleanly on Linux VPS. You bring the idea — I bring it to life, tuned so real people and AI engines actually find you.",
   services: [
     {
-      short: "E-Commerce",
-      tags: ["Next.js stores", "SEO", "Fast checkout"],
-      title: "Online stores that sell",
-      detail: "Fast stores that show up on Google, load quickly on any phone and make buying easy.",
+      short: "Web & SEO",
+      tags: ["Next.js", "SEO & GEO", "Fast Pages"],
+      title: "Websites that get found",
+      detail:
+        "Fast, clean websites built with Next.js. Structured so Google puts you high and AI engines like ChatGPT and Perplexity cite your brand.",
     },
     {
-      short: "Payments",
-      tags: ["M-Pesa STK Push", "Stripe", "Cards"],
-      title: "M-Pesa and card payments",
+      short: "NestJS APIs",
+      tags: ["NestJS", "PostgreSQL", "Clean APIs"],
+      title: "Backends that don't quit",
       detail:
-        "Customers pay by M-Pesa or card. Payments confirm instantly, receipts go out on their own, and totals match your books.",
+        "Rock-solid APIs, databases and business logic that handle traffic smoothly, without crashing or getting messy.",
     },
     {
-      short: "Business systems",
-      tags: ["POS", "ERP", "CRM"],
-      title: "POS, stock and customer systems",
+      short: "Linux & VPS",
+      tags: ["Ubuntu VPS", "Docker", "No Bloat"],
+      title: "Your app on your server",
       detail:
-        "Sales, stock and customers tracked in one place, so your team stops chasing spreadsheets.",
+        "Set up and deployed on a Linux VPS with Docker. Fast response times, reliable uptime, and zero crazy cloud bills.",
     },
     {
-      short: "Launch",
-      tags: ["Planning", "Hosting", "Support"],
-      title: "From idea to first sale",
+      short: "Idea to Live",
+      tags: ["From Scratch", "Shipped", "Maintained"],
+      title: "Giving life to your idea",
       detail:
-        "I plan it, build it and put it live, then stay on to fix, support and grow it with you.",
+        "From notes and sketches to a finished, live URL out in the world. One developer handling the whole build from start to finish.",
     },
   ],
   profile: {
     name: "Valentine Omonya",
-    role: "Freelance Full-Stack Engineer",
+    role: "Next.js & NestJS Full-Stack Developer",
     location: "Nairobi",
     image: "/avatar.webp",
   },

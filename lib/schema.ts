@@ -63,7 +63,7 @@ export function projectListSchema(projects: WorkProject[]) {
     "@type": "ItemList",
     name: "Selected projects",
     description:
-      "Online stores, websites, payment integrations and business systems built by Valentine Omonya.",
+      "Software, Next.js websites, NestJS backends, and Linux VPS deployments built by Valentine Omonya.",
     itemListElement: projects.map((project, i) => ({
       "@type": "SoftwareApplication",
       position: i + 1,
@@ -81,7 +81,7 @@ export function storiesListSchema(items: Story[]) {
   return {
     "@type": "ItemList",
     name: "Stories and Articles",
-    description: "Notes on Next.js, React, TypeScript and building software people use.",
+    description: "Notes on Next.js, NestJS, Linux VPS, SEO, GEO, and shipping software people use.",
     itemListElement: items.map((story, i) => ({
       "@type": "BlogPosting",
       position: i + 1,

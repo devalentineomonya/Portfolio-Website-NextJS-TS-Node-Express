@@ -8,7 +8,7 @@ import { stories } from "@/data/stories";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const TONES = ["butter", "lilac", "mint", "tangerine"] as const;
+const TONES = ["sage", "sand", "forest", "tangerine"] as const;
 const pad = (n: number) => String(n).padStart(2, "0");
 
 export const StoriesIndex = () => {

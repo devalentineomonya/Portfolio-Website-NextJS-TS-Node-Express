@@ -11,7 +11,7 @@ import { getHost, workProjects } from "@/data/work";
 gsap.registerPlugin(Flip, ScrollTrigger);
 
 const projects = workProjects.filter((p) => !p.archived);
-const TONES = ["lilac", "mint", "butter", "tangerine"] as const;
+const TONES = ["sage", "sand", "forest"] as const;
 const ALL = "all";
 
 /** Most-used technologies first, so the chips that filter the most come first. */
@@ -119,8 +119,8 @@ export const WorkIndex = () => {
         <span className="site-wi__label">Work</span>
         <h1 className="site-wi__headline">Client work &amp; products.</h1>
         <p className="site-wi__lede">
-          Websites, online stores and business systems for real clients, plus the products I build
-          and run myself.
+          Websites, full-stack apps and systems running on Linux VPS — built to give life to ideas
+          and get noticed on Google &amp; AI.
         </p>
       </header>
 
