@@ -1,0 +1,79 @@
+name: Deploy to Cloudflare Workers
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+  workflow_dispatch:
+
+concurrency:
+  group: cf-deploy-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Resolve target domain
+        id: target
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="${GITHUB_REF_NAME}"
+
+          if [ "$BRANCH" = "main" ]; then
+            echo "is_main=true" >> "$GITHUB_OUTPUT"
+            echo "site_url=https://www.devalentine.com" >> "$GITHUB_OUTPUT"
+          else
+            SLUG=$(printf '%s' "$BRANCH" \
+              | tr '[:upper:]' '[:lower:]' \
+              | sed -E 's/\.0$//; s/[^a-z0-9-]+/-/g; s/-+/-/g; s/^-+//; s/-+$//' \
+              | cut -c1-63 \
+              | sed -E 's/-+$//')
+
+            if [ -z "$SLUG" ] || [ "$SLUG" = "www" ]; then
+              SLUG="branch-${SLUG:-preview}"
+            fi
+
+            echo "is_main=false" >> "$GITHUB_OUTPUT"
+            echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+            echo "site_url=https://${SLUG}.devalentine.com" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Build static export
+        run: bun run build
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ steps.target.outputs.site_url }}
+          NEXT_PUBLIC_SANITY_PROJECT_ID: ${{ vars.NEXT_PUBLIC_SANITY_PROJECT_ID }}
+          NEXT_PUBLIC_SANITY_DATASET: ${{ vars.NEXT_PUBLIC_SANITY_DATASET }}
+
+      - name: Deploy production (main -> www.devalentine.com)
+        if: steps.target.outputs.is_main == 'true'
+        run: bunx wrangler@4.177.0 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Deploy branch preview (${{ steps.target.outputs.slug }}.devalentine.com)
+        if: steps.target.outputs.is_main != 'true'
+        run: >-
+          bunx wrangler@4.177.0 preview
+          --name "${{ steps.target.outputs.slug }}"
+          --message "${GITHUB_SHA::7} (${GITHUB_REF_NAME})"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Publish deployment summary
+        shell: bash
+        run: |
+          echo "Deployed \`${GITHUB_REF_NAME}\` to ${{ steps.target.outputs.site_url }}" >> "$GITHUB_STEP_SUMMARY"
