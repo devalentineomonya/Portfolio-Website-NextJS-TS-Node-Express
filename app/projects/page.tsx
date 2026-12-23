@@ -1,4 +1,4 @@
-import { defineQuery } from "next-sanity";
+import { defineQuery } from "@/sanity/lib/live";
 import { sanityFetch } from "@/sanity/lib/live";
 import ProjectsPageClient from "@/screens/projects/ProjectsPageClient";
 import { Projects, Products } from "@/sanity/sanity.types";

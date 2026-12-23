@@ -2,7 +2,7 @@ import Footer from "@/components/footer";
 import HeroSection from "@/screens/home/hero";
 import ProjectsSection from "@/components/projects";
 import ProductsSection from "@/components/products";
-import { defineQuery } from "next-sanity";
+import { defineQuery } from "@/sanity/lib/live";
 import { sanityFetch } from "@/sanity/lib/live";
 import { Products, Projects } from "@/sanity/sanity.types";
 

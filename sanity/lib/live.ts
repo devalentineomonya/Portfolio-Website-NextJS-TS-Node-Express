@@ -1,5 +1,7 @@
 import { client } from "./client";
 
+export const defineQuery = <T extends string>(query: T): T => query;
+
 export async function sanityFetch({
   query,
   params,

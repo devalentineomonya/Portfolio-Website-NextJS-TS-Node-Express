@@ -1,6 +1,6 @@
 import { sanityFetch } from "@/sanity/lib/live";
 import { Projects } from "@/sanity/sanity.types";
-import { defineQuery } from "next-sanity";
+import { defineQuery } from "@/sanity/lib/live";
 import ProjectPageClient from "@/screens/projects/ProjectPageClient.";
 import { notFound } from "next/navigation";
 
