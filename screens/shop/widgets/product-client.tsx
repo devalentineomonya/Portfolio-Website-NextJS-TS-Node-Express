@@ -9,7 +9,6 @@ import { motion } from "framer-motion";
 import { CheckIcon, Minus, Plus, Trash2 } from "lucide-react";
 import { Product } from "@/types/product";
 import { urlFor } from "@/sanity/lib/image";
-import { unstable_ViewTransition as ViewTransition } from "react";
 import { useCartStore } from "@/stores/cart-store";
 
 const ProductClient: React.FC<{ product: Product }> = ({ product }) => {
@@ -210,8 +209,7 @@ const ProductClient: React.FC<{ product: Product }> = ({ product }) => {
       </div>
       <motion.div variants={itemVariants} className="relative aspect-square">
         <Card className="h-full">
-          <ViewTransition name={product.slug.current}>
-            <Image
+                      <Image
               src={urlFor(product.image).url()}
               alt={product.name}
               fill
@@ -220,7 +218,6 @@ const ProductClient: React.FC<{ product: Product }> = ({ product }) => {
               }}
               className="rounded-lg object-cover"
             />
-          </ViewTransition>
         </Card>
       </motion.div>
     </motion.div>
