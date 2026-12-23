@@ -1,0 +1,27 @@
+{
+  "name": "portfolio",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "previews": {},
+  "routes": [
+    {
+      "pattern": "www.devalentine.com",
+      "custom_domain": true,
+      "enabled": true,
+      "previews_enabled": false
+    },
+    {
+      "pattern": "devalentine.com",
+      "custom_domain": true,
+      "enabled": true,
+      "previews_enabled": true
+    }
+  ]
+}
